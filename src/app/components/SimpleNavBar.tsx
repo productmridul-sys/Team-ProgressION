@@ -1,6 +1,6 @@
 import { Moon, Sun } from "lucide-react";
 import { NavLink } from "react-router";
-import marketplaceLogo from "figma:asset/d3dfd0e2dd08352d96fcb6fa086d5fd6c221ed9b.png";
+import marketplaceLogo from "../../assets/logo.png";
 
 interface SimpleNavBarProps {
   isDark: boolean;
