@@ -60,7 +60,7 @@ export function SimpleKPICard({ label, value, id, isSelected, onClick, afterValu
             lineHeight: "16px",
           }}
         >
-          Previous year: {afterValue} ({change})
+          Previous 6 months: {afterValue} ({change})
         </div>
       )}
     </button>
